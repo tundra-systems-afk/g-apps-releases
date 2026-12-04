@@ -33,8 +33,8 @@
       "versionCode": 11,
       "versionName": "1.10",
       "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gs-controldeck-v1.10/GsControlDeck-v1.10.apk",
-      "sha256": "56f343e33ec23e7d7ce2b48ae1b8e387214dd5797cda490a386cfb518e63a9c6",
-      "size": 483866,
+      "sha256": "46e419ac80a995925505996f7c1ad1b9be5da5e6c207661e9e33f14a71e03e56",
+      "size": 483858,
       "notes": "Automatic updates."
     }
   }
