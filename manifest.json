@@ -3,39 +3,39 @@
   "apps": {
     "com.gswire.live": {
       "name": "G's Wire Live",
-      "versionCode": 10,
-      "versionName": "1.9",
-      "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gwire-live-v1.9/GWireLive-v1.9.apk",
-      "sha256": "05cc3e1aa8e8d40d897fab5d8e8c4faf9ac3f487b0a2b8d48a31d90243c95a91",
-      "size": 348170,
-      "notes": "Cleaner Alaska block and automatic updates."
+      "versionCode": 11,
+      "versionName": "1.10",
+      "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gwire-live-v1.10/GWireLive-v1.10.apk",
+      "sha256": "e48b69f120287559c3bdffabc0d1ab4014294671ed99e60183c7a1176a5cdb10",
+      "size": 351582,
+      "notes": "Theme picker: Art Deco (default), Stealth, Carbon and After Hours."
     },
     "com.gsrange.log": {
       "name": "G's Range",
-      "versionCode": 2,
-      "versionName": "1.1",
-      "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gs-range-v1.1/GsRange-v1.1.apk",
-      "sha256": "b2c9156f66f6daa22a1f14a9655bc22253f8e54f4ae8eaec6ae1efae3cb91d33",
-      "size": 238002,
-      "notes": "Automatic updates."
+      "versionCode": 3,
+      "versionName": "1.2",
+      "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gs-range-v1.2/GsRange-v1.2.apk",
+      "sha256": "acf9797af689ef6673aa4c428ac19e06b124b5a280be88c1dbdb34db14032ce3",
+      "size": 240982,
+      "notes": "Theme picker: Art Deco (default), Stealth, Carbon and After Hours."
     },
     "com.gsjeep.log": {
       "name": "G's Jeep",
-      "versionCode": 2,
-      "versionName": "1.1",
-      "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gs-jeep-v1.1/GsJeep-v1.1.apk",
-      "sha256": "7cb6f61b997d525221fe5ec280bd05bdbce3ca446fce6df45266662cb68d7fdd",
-      "size": 247518,
-      "notes": "Automatic updates."
+      "versionCode": 3,
+      "versionName": "1.2",
+      "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gs-jeep-v1.2/GsJeep-v1.2.apk",
+      "sha256": "e0ed000e6ca22ac5a6e3d5cd869d8e1f0e5a8fbf3964c003f345dfbbef2b9881",
+      "size": 250558,
+      "notes": "Theme picker: Art Deco (default), Stealth, Carbon and After Hours."
     },
     "com.gswire.controldeck": {
       "name": "G's Control Deck",
-      "versionCode": 11,
-      "versionName": "1.10",
-      "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gs-controldeck-v1.10/GsControlDeck-v1.10.apk",
-      "sha256": "46e419ac80a995925505996f7c1ad1b9be5da5e6c207661e9e33f14a71e03e56",
-      "size": 483858,
-      "notes": "Automatic updates."
+      "versionCode": 12,
+      "versionName": "1.11",
+      "apk": "https://github.com/tundra-systems-afk/g-apps-releases/releases/download/gs-controldeck-v1.11/GsControlDeck-v1.11.apk",
+      "sha256": "c87336066fbc85e2bcd9f663d0344f29b13f3347dc160046c155308a0874e636",
+      "size": 486754,
+      "notes": "Theme picker: Art Deco (default), Stealth, Carbon and After Hours."
     }
   }
 }
